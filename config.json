@@ -10,12 +10,12 @@
       "listen_port": 8080,
       "users": [
         {
-          "uuid": "你的uuid"
+          "uuid": "463b2b80-51b5-469e-b9a1-99335632a7ad"
         }
       ],
       "transport": {
         "type": "ws",
-        "path": "/vless-ws"
+        "path": "/sadaf1s546as615fasv165asjni-ws"
       }
     }
   ],
